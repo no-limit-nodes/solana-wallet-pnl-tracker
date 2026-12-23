@@ -1,0 +1,1 @@
+{"name":"solana-wallet-pnl-tracker","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"demo":"node index.js --demo","test":"node --test","start":"node index.js"}}
